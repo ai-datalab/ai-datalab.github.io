@@ -226,6 +226,9 @@ function PowerBiDemoLink({ s, className }: { s: Solution | undefined; className:
   return (
     <div className="powerbi-demo">
       <a className={className} href={s.powerBiDemo} target="_blank" rel="noreferrer" aria-label={`${s.name}: Live Power BI demo`}>Live Power BI demo</a>
+      {s.morePowerBiDemos?.map((d) => (
+        <a key={d.url} className={className} href={d.url} target="_blank" rel="noreferrer" aria-label={`${s.name}: ${d.label}`}>{d.label}</a>
+      ))}
       <span className="muted">Microsoft employees &amp; partners<br />Sign-in and access required</span>
     </div>
   )
@@ -720,6 +723,9 @@ function SolutionPage({ s, live }: { s: Solution; live: Live }) {
           <div className="cta-row">
             <DemoLinks id={s.id} className="key" />
             {s.powerBiDemo && <a className="key" href={s.powerBiDemo} target="_blank" rel="noreferrer">Live Power BI demo</a>}
+            {s.morePowerBiDemos?.map((d) => (
+              <a key={d.url} className="key" href={d.url} target="_blank" rel="noreferrer">{d.label}</a>
+            ))}
             <SetupLink s={s} className="key" />
             <ExplainerLink s={s} />
             <a className="key key-primary" href={`https://github.com/${s.repo}`} target="_blank" rel="noreferrer">

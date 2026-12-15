@@ -7,10 +7,13 @@ test('live Power BI demos point to the matching walkthroughs only', () => {
   const links = Object.fromEntries(solutions.filter((s) => s.powerBiDemo).map((s) => [s.id, s.powerBiDemo]))
   const base = 'https://microsoft.github.io/Analytics-Hub/demos/#'
   assert.deepEqual(links, {
+    'ai-datahub': `${base}datahub`,
     'ai-in-one': `${base}ai-in-one`,
     valuelens: `${base}value-lens`,
     'consumption-central': `${base}consumption-central`,
   })
+  const hub = solutions.find((s) => s.id === 'ai-datahub')
+  assert.deepEqual(hub.morePowerBiDemos, [{ label: 'M365 Usage Power BI demo', url: `${base}m365-usage` }])
 })
 
 test('restricted walkthroughs appear beside main-page app demos and on solution pages', async () => {
