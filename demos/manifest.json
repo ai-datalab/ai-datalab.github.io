@@ -28,14 +28,14 @@
       "kind": "app",
       "source": {
         "repository": "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
-        "commit": "9bc60ea8691bc761d6ca14f96820b22335f8f637",
+        "commit": "1ee1ac610cdf09c0aa319035088ce381cb583d97",
         "directory": "app"
       },
       "build": {
         "command": "npm ci && python -m pip install -e ..\\core && npm run build:demo (from app)",
         "runtime": "Node.js 26.13.0; Python 3.12.10; DuckDB 1.5.5",
         "checksumManifest": "SHA256SUMS.txt",
-        "checksumManifestSha256": "49db625690568c772d1f434e2cb8b2e70914570eaf9407be531072b90f9e5951"
+        "checksumManifestSha256": "2ef9074241f25f1ff8ba2acdaf3571a2ada604b7682c69624da1f7635d4bcad5"
       },
       "safety": {
         "inventedFixtures": true,
