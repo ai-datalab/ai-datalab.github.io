@@ -116,6 +116,7 @@ export interface Solution {
   beforeYouStart: string[]
   tryFirst?: { label: string; url: string }
   powerBiDemo?: string
+  morePowerBiDemos?: { label: string; url: string }[]
   videos: Video[]
   installerVideo?: HostedVideo
   overviewVideo?: HostedVideo
@@ -162,6 +163,8 @@ export const solutions: Solution[] = [
       video: dataHubExplainerVideo,
       note: 'A page-by-page guide. Cross-vendor views are excluded. Some optional sources show their demo empty states; worked arithmetic is fictional. Captions are approximate.',
     },
+    powerBiDemo: 'https://microsoft.github.io/Analytics-Hub/demos/#datahub',
+    morePowerBiDemos: [{ label: 'M365 Usage Power BI demo', url: 'https://microsoft.github.io/Analytics-Hub/demos/#m365-usage' }],
     preview: { src: 'previews/analytics-hub.gif', alt: 'DataHub App, cycling through its pages on sample data' },
     includes: ['valuelens', 'agent-monitor', 'consumption-central'],
     stars: 10,
