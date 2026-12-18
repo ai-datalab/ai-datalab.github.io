@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
-  "sourceRevision": "1ee1ac610cdf09c0aa319035088ce381cb583d97",
+  "sourceRevision": "26283649bfd54d4adde6a619a1092800298d1587",
   "sourceDirty": false,
   "sampleTree": "d6009d3b2dab0eaa6a489b63f957b5b648d04c23",
   "node": "v26.13.0",

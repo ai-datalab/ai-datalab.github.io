@@ -11,7 +11,7 @@ const demoDir = path.join(root, 'demos', 'builds', 'copilot-datahub')
 const sha256 = (data) => createHash('sha256').update(data).digest('hex')
 
 test('DataHub descriptions include the Cowork tagline', async () => {
-  assert.equal(hub.name, 'DataHub App')
+  assert.equal(hub.name, 'DataHub (API)')
   assert.equal(hub.tagline, 'for Microsoft Copilot, Agents, Cowork and Autopilots')
   assert.match(hub.summary, /Cowork readiness/)
 
