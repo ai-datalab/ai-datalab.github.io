@@ -130,7 +130,7 @@ export interface Solution {
 export const solutions: Solution[] = [
   {
     id: 'ai-datahub',
-    name: 'DataHub App',
+    name: 'DataHub (API)',
     tagline: 'for Microsoft Copilot, Agents, Cowork and Autopilots',
     repo: 'microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots',
     summary:

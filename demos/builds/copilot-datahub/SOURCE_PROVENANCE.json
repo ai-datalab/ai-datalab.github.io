@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
-  "sourceRevision": "1ee1ac610cdf09c0aa319035088ce381cb583d97",
+  "sourceRevision": "e660f599f69e2e2efefb19660f240f09094db599",
   "sourceDirty": false,
   "sampleTree": "d6009d3b2dab0eaa6a489b63f957b5b648d04c23",
   "node": "v26.13.0",
@@ -59,7 +59,7 @@
     "samples/product_feedback_sample.csv": "6a462308fd28e86152419d4b30722d5add6646ae297fe33be8e51d111856db98",
     "fabric/ValueLens - Fabric.pbit": "ecf9144c88d01c4667181fe945407eb5b56763ff24c74f24b1793a1a024b1415",
     "fabric/Add Credit Consumption/seed_sample_data.py": "64e7139e32fe38216d17fb1cd6073ff8201e54342d5dbc9de0bc9935656f6e42",
-    "app/scripts/build-demo-data.py": "7781442581e14b3aee2dc5542dba8291c0c3296c122aebff81cdbda5384d4314",
+    "app/scripts/build-demo-data.py": "08f5d5dd7f93f14c5d07d7014b3680ddfcef02db39e656af55b9fc7f56bad3ec",
     "core/valuelens_core/__init__.py": "797225ba2a80f4e7d2335ae4054be3c6b4b8fa05885ee0b0840387dd33aa01f0",
     "core/valuelens_core/__main__.py": "be06de029b36516b26d5845ecf66ec4b66b50d7977c3ae62ddb75aa77d01bf46",
     "core/valuelens_core/a365.py": "ea9f3aa96e78eb3a46723c1280d5a1c15b060e21737f8c0f607626b024851cf2",
